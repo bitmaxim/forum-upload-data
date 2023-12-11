@@ -16,4 +16,9 @@ db_schema:
     client: none
     server: full
     columns: []
+  cdata:
+    client: none
+    server: full
+    columns: []
+    title: cdata
 renamed: true

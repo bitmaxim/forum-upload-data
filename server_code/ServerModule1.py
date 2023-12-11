@@ -12,4 +12,4 @@ def save_to_table(dicts, rows=None):
     # d is now a dict of {columnname -> value} for this row
     # We use Python's **kwargs syntax to pass the whole dict as
     # keyword arguments
-    app_tables.my_table.add_row(**d)
+    app_tables.cdata.add_row(**d)
