@@ -1,24 +1,23 @@
-correct_dependency_ids: {}
-dependencies: []
-services:
-- source: /runtime/services/tables.yml
-  client_config: {}
-  server_config: {}
-package_name: Forum_Upload_Data
 allow_embedding: false
-name: Clone of Forum Upload Data v2
-runtime_options: {version: 2, client_version: '3', server_version: python3-sandbox,
-  server_spec: null}
-startup_form: Form1
+correct_dependency_ids: {}
 db_schema:
-  my_table:
-    title: Table 1
-    client: none
-    server: full
-    columns: []
   cdata:
     client: none
-    server: full
     columns: []
+    server: full
     title: cdata
+  my_table:
+    client: none
+    columns: []
+    server: full
+    title: Table 1
+dependencies: []
+name: Clone of Forum Upload Data v2
+package_name: Forum_Upload_Data
 renamed: true
+runtime_options: {client_version: '3', server_spec: null, server_version: python3-sandbox, version: 2}
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
+startup_form: Form1
